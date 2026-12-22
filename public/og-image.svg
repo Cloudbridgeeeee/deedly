@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f2ea"/>
+  <rect x="770" y="0" width="430" height="630" fill="#4b3621"/>
+  <g transform="translate(80 78) scale(0.9)"><path d="M8 58V32a24 24 0 0 1 48 0v26H44V32a12 12 0 0 0-24 0v26z" fill="#4b3621" /><rect x="26" y="44" width="12" height="14" rx="2" fill="#e0c097" /></g>
+  <text x="152" y="122" font-family="Newsreader, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#1a1510" letter-spacing="-1">Deedly</text>
+  <text x="80" y="300" font-family="Newsreader, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#1a1510" letter-spacing="-2">Trust every title</text>
+  <text x="80" y="376" font-family="Newsreader, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#1a1510" letter-spacing="-2">before you buy.</text>
+  <rect x="80" y="422" width="160" height="6" rx="3" fill="#e0c097"/>
+  <g transform="translate(820 150) scale(3.2)"><path d="M8 58V32a24 24 0 0 1 48 0v26H44V32a12 12 0 0 0-24 0v26z" fill="#e0c097" /><rect x="26" y="44" width="12" height="14" rx="2" fill="#f6f2ea" /></g>
+  <text x="820" y="420" font-family="Newsreader, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f6f2ea" fill-opacity=".85">Clean land titles,</text>
+  <text x="820" y="454" font-family="Newsreader, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f6f2ea" fill-opacity=".85">verified in minutes.</text>
+</svg>

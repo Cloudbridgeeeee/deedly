@@ -1,0 +1,16 @@
+{
+  "name": "Deedly",
+  "short_name": "Deedly",
+  "description": "AI land records software that digitises deeds and registry books, traces ownership chains and flags overlapping plots and suspect documents, so registries and buyers can check a title with traceable evidence.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#f6f2ea",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
