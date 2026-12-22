@@ -4,8 +4,8 @@
   "description": "AI land records software that digitises deeds and registry books, traces ownership chains and flags overlapping plots and suspect documents, so registries and buyers can check a title with traceable evidence.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f2ea",
-  "theme_color": "#f6f2ea",
+  "background_color": "#f4eee2",
+  "theme_color": "#f4eee2",
   "icons": [
     {
       "src": "/favicon.svg",
