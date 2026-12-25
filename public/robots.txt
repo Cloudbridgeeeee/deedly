@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://deedly.site/sitemap.xml
+Sitemap: https://deedly.fun/sitemap.xml

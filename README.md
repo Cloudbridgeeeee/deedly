@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Deedly.
 - Founder: Etim Asuquo (Founder & CEO)
 - Co-founder: Chidera Obi (Co-founder & CTO)
 - Co-founder: Bukola Salami (Co-founder, GIS & Cadastral)
-- Contact: etim@deedly.site
+- Contact: etim@deedly.fun
 - Business model: Annual registry licence, plus per-search pricing for private users
 
 ## Stack
